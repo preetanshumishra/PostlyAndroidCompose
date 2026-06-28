@@ -7,12 +7,12 @@ plugins {
 }
 
 android {
-    namespace = "com.preetanshu.postlyandroidcompose"
+    namespace = "com.preetanshumishra.postlyandroidcompose"
     compileSdk = 36
     compileSdkMinor = 1
 
     defaultConfig {
-        applicationId = "com.preetanshu.postlyandroidcompose"
+        applicationId = "com.preetanshumishra.postlyandroidcompose"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
